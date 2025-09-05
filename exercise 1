@@ -1,0 +1,8 @@
+age = 13
+name = "thomas"
+last_name = " cuellar suarez"
+counter = 0
+counter += 1
+city = "cali"
+greeting = "hello"
+print ( greeting + name + last_name + "from " + city )
